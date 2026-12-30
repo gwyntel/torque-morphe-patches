@@ -2,6 +2,20 @@
 
 Morphe patch source for Torque Pro (`org.prowl.torque`), version 1.12.108.
 
+### How to use these patches
+
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/gwyntel/torque-morphe-patches
+
+<a href="https://morphe.software/add-source?github=gwyntel/torque-morphe-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+## 🩹 Patches list
+
+<!-- PATCHES_START -->
+
+<!-- PATCHES_END -->
+
 ## Patches
 
 ### Remove Play licensing check
