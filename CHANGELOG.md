@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/gwyntel/torque-morphe-patches/compare/v1.0.0...v1.1.0) (2027-01-02)
+
+### ✨ New Features
+
+* add Torque 1.12.96 support ([1807b30](https://github.com/gwyntel/torque-morphe-patches/commit/1807b30c5195917c0dff820ca25340d38cb789d2))
+
 ## 1.0.0 (2026-12-30)
 
 ### ✨ New Features
