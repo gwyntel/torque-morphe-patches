@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/gwyntel/torque-morphe-patches/compare/v1.1.0...v1.2.0) (2027-01-02)
+
+### ✨ New Features
+
+* fix backup restore on Android 14+ for 1.12.108 ([2efa13b](https://github.com/gwyntel/torque-morphe-patches/commit/2efa13b4240813744513b99c739a2e4719ec2853))
+
 ## [1.1.0](https://github.com/gwyntel/torque-morphe-patches/compare/v1.0.0...v1.1.0) (2027-01-02)
 
 ### ✨ New Features

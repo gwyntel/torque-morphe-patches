@@ -14,11 +14,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/gwyntel/torque-morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0](https://github.com/gwyntel/torque-morphe-patches/releases/tag/v1.2.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Torque**](PATCHES.md#torque-orgprowltorque) | 1 | `1.12.108` | [`org.prowl.torque`](https://play.google.com/store/apps/details?id=org.prowl.torque) |
+| 1 | [**Torque**](PATCHES.md#torque-orgprowltorque) | 2 | `1.12.108` | [`org.prowl.torque`](https://play.google.com/store/apps/details?id=org.prowl.torque) |
 <!-- PATCHES_END -->
 
 ## Patches
