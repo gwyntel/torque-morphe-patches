@@ -1,6 +1,7 @@
 # GwynTel Torque Patches
 
-Morphe patch source for Torque Pro (`org.prowl.torque`), version 1.12.108.
+Morphe patch source for Torque Pro (`org.prowl.torque`), versions 1.12.108 and
+1.12.96.
 
 ### How to use these patches
 
@@ -48,6 +49,13 @@ Library (LVL) lives in `defpackage` classes with Unicode names:
   dialog, opens `market://details?id=org.prowl.torque` and quits the app.
 - `Lۓ;` — LicenseValidator result dispatch (`Г(ILࣇ;)V`), `Lݰ;` —
   LicenseChecker (binds `com.android.vending.licensing.ILicensingService`).
+
+In 1.12.96 the same LVL is obfuscated differently: the policy verdict is
+`Lय़;->ĉ(I)Ljava/lang/String;` (takes the cached state code, `"gY"` before
+`"gX"`), and the failure handler is the instance method
+`Lorg/prowl/torque/landing/FrontPage$Ӡ;->Ċ()V`. Note that the 1.12.96 APK
+circulating as a mirror is re-signed with the public AOSP test key
+(`CN=Android`) — it is not an original Play-signed build.
 
 ## Build
 

@@ -52,3 +52,49 @@ internal object LicenseFailureHandlerFingerprint : Fingerprint(
         ),
     ),
 )
+
+/**
+ * 1.12.96 variant of the policy result check.
+ *
+ * Older obfuscation: the policy verdict method takes the cached state code as an
+ * Int parameter and returns "gY" (licensed) or "gX" (not licensed) in the
+ * opposite string order from 1.12.108.
+ */
+internal object LicensePolicyResultFingerprint1120096 : Fingerprint(
+    returnType = "Ljava/lang/String;",
+    parameters = listOf("I"),
+    isStatic = false,
+    filters = listOf(
+        string("gY"),
+        string("gX"),
+        methodCall(
+            definingClass = "Ljava/lang/System;",
+            name = "currentTimeMillis",
+        ),
+        opcode(Opcode.RETURN_OBJECT),
+    ),
+)
+
+/**
+ * 1.12.96 variant of the license failure handler.
+ *
+ * It is an instance method on the FrontPage license-callback class that clears
+ * the licensing salt and starts the failure thread (dialog, Play Store
+ * redirect, quit).
+ */
+internal object LicenseFailureHandlerFingerprint1120096 : Fingerprint(
+    returnType = "V",
+    parameters = emptyList(),
+    isStatic = false,
+    filters = listOf(
+        fieldAccess(
+            opcode = Opcode.SPUT_OBJECT,
+            definingClass = "Lorg/prowl/torque/landing/FrontPage;",
+            type = "[B",
+        ),
+        methodCall(
+            definingClass = "Ljava/lang/Thread;",
+            name = "start",
+        ),
+    ),
+)
