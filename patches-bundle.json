@@ -1,8 +1,8 @@
 {
-  "created_at": "2027-01-02T18:06:26",
-  "description": "## [1.1.0](https://github.com/gwyntel/torque-morphe-patches/compare/v1.0.0...v1.1.0) (2027-01-02)\n\n### ✨ New Features\n\n* add Torque 1.12.96 support ([1807b30](https://github.com/gwyntel/torque-morphe-patches/commit/1807b30c5195917c0dff820ca25340d38cb789d2))",
-  "download_url": "https://github.com/gwyntel/torque-morphe-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2027-01-02T18:26:55",
+  "description": "## [1.2.0](https://github.com/gwyntel/torque-morphe-patches/compare/v1.1.0...v1.2.0) (2027-01-02)\n\n### ✨ New Features\n\n* fix backup restore on Android 14+ for 1.12.108 ([2efa13b](https://github.com/gwyntel/torque-morphe-patches/commit/2efa13b4240813744513b99c739a2e4719ec2853))",
+  "download_url": "https://github.com/gwyntel/torque-morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "public_key": "pNoFgV9KDe9KBKpWpHKBvBJFWIA+75SWbjwqneLVqUE="
 }
